@@ -1,0 +1,6 @@
+
+    <div class="row" *ngIf="moviesArr.length > 0">
+        <div class="col-md-4 pt-5" *ngFor="let movie of moviesArr; trackBY: trackByFun">
+            <app-movie-card [movieObj]="movie"></app-movie-card>
+        </div>
+    </div>
